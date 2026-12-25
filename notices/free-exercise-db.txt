@@ -1,0 +1,15 @@
+Exercise photos and data: Free Exercise DB
+https://github.com/yuhonas/free-exercise-db
+
+The exercise data (JSON) from Free Exercise DB is released into the public
+domain under The Unlicense, adapted from the upstream wrkout/exercises.json
+project.
+
+Important caveat, as stated by the upstream project: the exercise images were
+originally sourced from an upstream project and should not be assumed to be
+public domain. Upstream advises reviewing copyright ownership before using
+the images in commercial or public-facing projects. See the upstream issue:
+https://github.com/yuhonas/free-exercise-db/issues/13
+
+This attribution is kept here for transparency; it is not a claim that the
+images are licensed for redistribution.
